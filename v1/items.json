@@ -1,0 +1,306 @@
+{
+  "version": 1,
+  "updated_at": "2026-12-12T10:00:00Z",
+  "items": [
+    {
+      "id": 1,
+      "autore": "...",
+      "citazione": "цитата ...",
+      "is_active": true
+    },
+    {
+      "id": 2,
+      "autore": "...",
+      "citazione": "цитата ...",
+      "is_active": true
+    },
+    {
+      "id": 3,
+      "autore": "...",
+      "citazione": "цитата ...",
+      "is_active": true
+    },
+    {
+      "id": 4,
+      "autore": "...",
+      "citazione": "цитата ...",
+      "is_active": true
+    },
+    {
+      "id": 5,
+      "autore": "...",
+      "citazione": "цитата ...",
+      "is_active": true
+    },
+    {
+      "id": 6,
+      "autore": "...",
+      "citazione": "цитата ...",
+      "is_active": true
+    },
+    {
+      "id": 7,
+      "autore": "...",
+      "citazione": "цитата ...",
+      "is_active": true
+    },
+    {
+      "id": 8,
+      "autore": "...",
+      "citazione": "цитата ...",
+      "is_active": true
+    },
+    {
+      "id": 9,
+      "autore": "...",
+      "citazione": "цитата ...",
+      "is_active": true
+    },
+    {
+      "id": 10,
+      "autore": "...",
+      "citazione": "цитата ...",
+      "is_active": true
+    },
+    {
+      "id": 11,
+      "autore": "...",
+      "citazione": "цитата ...",
+      "is_active": true
+    },
+    {
+      "id": 12,
+      "autore": "...",
+      "citazione": "цитата ...",
+      "is_active": true
+    },
+    {
+      "id": 13,
+      "autore": "...",
+      "citazione": "цитата ...",
+      "is_active": true
+    },
+    {
+      "id": 14,
+      "autore": "...",
+      "citazione": "цитата ...",
+      "is_active": true
+    },
+    {
+      "id": 15,
+      "autore": "...",
+      "citazione": "цитата ...",
+      "is_active": true
+    },
+    {
+      "id": 16,
+      "autore": "...",
+      "citazione": "цитата ...",
+      "is_active": true
+    },
+    {
+      "id": 17,
+      "autore": "...",
+      "citazione": "цитата ...",
+      "is_active": true
+    },
+    {
+      "id": 18,
+      "autore": "...",
+      "citazione": "цитата ...",
+      "is_active": true
+    },
+    {
+      "id": 19,
+      "autore": "...",
+      "citazione": "цитата ...",
+      "is_active": true
+    },
+    {
+      "id": 20,
+      "autore": "...",
+      "citazione": "цитата ...",
+      "is_active": true
+    },
+    {
+      "id": 21,
+      "autore": "...",
+      "citazione": "цитата ...",
+      "is_active": true
+    },
+    {
+      "id": 22,
+      "autore": "...",
+      "citazione": "цитата ...",
+      "is_active": true
+    },
+    {
+      "id": 23,
+      "autore": "...",
+      "citazione": "цитата ...",
+      "is_active": true
+    },
+    {
+      "id": 24,
+      "autore": "...",
+      "citazione": "цитата ...",
+      "is_active": true
+    },
+    {
+      "id": 25,
+      "autore": "...",
+      "citazione": "цитата ...",
+      "is_active": true
+    },
+    {
+      "id": 26,
+      "autore": "...",
+      "citazione": "цитата ...",
+      "is_active": true
+    },
+    {
+      "id": 27,
+      "autore": "...",
+      "citazione": "цитата ...",
+      "is_active": true
+    },
+    {
+      "id": 28,
+      "autore": "...",
+      "citazione": "цитата ...",
+      "is_active": true
+    },
+    {
+      "id": 29,
+      "autore": "...",
+      "citazione": "цитата ...",
+      "is_active": true
+    },
+    {
+      "id": 30,
+      "autore": "...",
+      "citazione": "цитата ...",
+      "is_active": true
+    },
+    {
+      "id": 31,
+      "autore": "...",
+      "citazione": "цитата ...",
+      "is_active": true
+    },
+    {
+      "id": 32,
+      "autore": "...",
+      "citazione": "цитата ...",
+      "is_active": true
+    },
+    {
+      "id": 33,
+      "autore": "...",
+      "citazione": "цитата ...",
+      "is_active": true
+    },
+    {
+      "id": 34,
+      "autore": "...",
+      "citazione": "цитата ...",
+      "is_active": true
+    },
+    {
+      "id": 35,
+      "autore": "...",
+      "citazione": "цитата ...",
+      "is_active": true
+    },
+    {
+      "id": 36,
+      "autore": "...",
+      "citazione": "цитата ...",
+      "is_active": true
+    },
+    {
+      "id": 37,
+      "autore": "...",
+      "citazione": "цитата ...",
+      "is_active": true
+    },
+    {
+      "id": 38,
+      "autore": "...",
+      "citazione": "цитата ...",
+      "is_active": true
+    },
+    {
+      "id": 39,
+      "autore": "...",
+      "citazione": "цитата ...",
+      "is_active": true
+    },
+    {
+      "id": 40,
+      "autore": "...",
+      "citazione": "цитата ...",
+      "is_active": true
+    },
+    {
+      "id": 41,
+      "autore": "...",
+      "citazione": "цитата ...",
+      "is_active": true
+    },
+    {
+      "id": 42,
+      "autore": "...",
+      "citazione": "цитата ...",
+      "is_active": true
+    },
+    {
+      "id": 43,
+      "autore": "...",
+      "citazione": "цитата ...",
+      "is_active": true
+    },
+    {
+      "id": 44,
+      "autore": "...",
+      "citazione": "цитата ...",
+      "is_active": true
+    },
+    {
+      "id": 45,
+      "autore": "...",
+      "citazione": "цитата ...",
+      "is_active": true
+    },
+    {
+      "id": 46,
+      "autore": "...",
+      "citazione": "цитата ...",
+      "is_active": true
+    },
+    {
+      "id": 47,
+      "autore": "...",
+      "citazione": "цитата ...",
+      "is_active": true
+    },
+    {
+      "id": 48,
+      "autore": "...",
+      "citazione": "цитата ...",
+      "is_active": true
+    },
+    {
+      "id": 49,
+      "autore": "...",
+      "citazione": "цитата ...",
+      "is_active": true
+    },
+    {
+      "id": 50,
+      "autore": "...",
+      "citazione": "цитата ...",
+      "is_active": true
+    }
+  ]
+}
